@@ -9381,5 +9381,235 @@
    "about_ur": "\u0646\u0627\u0646\u06a9 \u0648\u0627\u0691\u06c1\u060c \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u062f\u0644 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2\u060c \u06a9\u06cc\u0641\u06d2 \u0633\u0644\u0627\u0645 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u0627\u0648\u0631 \u0622\u0646\u06d2 \u0648\u0627\u0644\u0648\u06ba \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u06a9\u06cc \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u0646\u0627\u0646\u06a9 \u0648\u0627\u0691\u06c1 \u0645\u06cc\u06ba \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u0627\u067e\u0646\u06d2 \u0648\u0642\u062a \u06a9\u0627 \u0644\u0637\u0641 \u0627\u0679\u06be\u0627\u0626\u06cc\u06ba\u06d4"
   },
   "tv": 4
+ },
+ "node5123961620": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Nanak Wara",
+   "addr:province": "Sindh",
+   "addr:street": "Princes street",
+   "amenity": "cafe",
+   "name": "Cafe Nasim - Nanak Wara"
+  },
+  "lat": 24.8587819,
+  "lon": 67.0073394,
+  "slug": "cafe-nasim-nanak-wara-1620",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Nasim in Nanak Wara",
+   "about": "Welcome to Cafe Nasim, a cozy caf\u00e9 located right here in Nanak Wara, Karachi. We are happy to serve our local community. Visit us today to experience our caf\u00e9.",
+   "tagline_ur": "\u0646\u0627\u0646\u06a9 \u0648\u0627\u0691\u0627 \u0645\u06cc\u06ba \u0646\u0635\u06cc\u0645 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0646\u0635\u06cc\u0645 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0646\u0627\u0646\u06a9 \u0648\u0627\u0691\u0627 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u06a9\u06cc\u0641\u06d2 \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5124409146": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Zaibunnisa Street",
+   "amenity": "cafe",
+   "name": "Khyber Cafe"
+  },
+  "lat": 24.8608919,
+  "lon": 67.0275926,
+  "slug": "khyber-cafe-9146",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Khyber Cafe in Karachi.",
+   "about": "Welcome to Khyber Cafe, a local caf\u00e9 located in Karachi. We are happy to serve the Karachi community. Visit us soon.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062e\u06cc\u0628\u0631 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u062e\u06cc\u0628\u0631 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u06a9\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u0648\u062a\u06cc \u06c1\u06d2\u06d4 \u062c\u0644\u062f \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5124409147": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Zaibunnisa Street",
+   "amenity": "cafe",
+   "name": "Cafe Gulzar"
+  },
+  "lat": 24.8608411,
+  "lon": 67.0275202,
+  "slug": "cafe-gulzar-9147",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Gulzar in Karachi",
+   "about": "Welcome to Cafe Gulzar, your local caf\u00e9 located right here in Karachi. We are proud to serve the Karachi community. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u09ab\u09c7 \u06af\u0644\u0632\u0627\u0631 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u06cc\u09ab\u09c7 \u06af\u0644\u0632\u0627\u0631 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u0622\u067e \u06a9\u0627 \u0627\u067e\u0646\u0627 \u0645\u0642\u0627\u0645\u06cc \u06a9\u06cc\u09ab\u09c7 \u062c\u0648 \u06cc\u06c1\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u0648\u0632\u0679 \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node5126511124": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "M A Jinnah Road",
+   "amenity": "cafe",
+   "cuisine": "regional",
+   "name": "Cafe Darakshan (Irani Cafe)",
+   "name:en": "Cafe Darakshan"
+  },
+  "lat": 24.8647827,
+  "lon": 67.0249815,
+  "slug": "cafe-darakshan-1124",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Darakshan in Karachi",
+   "about": "Welcome to Cafe Darakshan (Irani Cafe) located in Karachi. We are a regional caf\u00e9 proudly serving our local community. Visit us soon to enjoy our regional cuisine.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u0641\u06d2 \u062f\u0631\u062e\u0634\u0627\u06ba \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06a9\u06cc\u0641\u06d2 \u062f\u0631\u062e\u0634\u0627\u06ba (\u0627\u06cc\u0631\u0627\u0646\u06cc \u06a9\u06cc\u0641\u06d2) \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u06a9\u06cc\u0641\u06d2 \u06c1\u06cc\u06ba \u062c\u0648 \u0641\u062e\u0631 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06c1\u0645\u0627\u0631\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u062a\u0627 \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u06a9\u06be\u0627\u0646\u0648\u06ba \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062c\u0644\u062f \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5128662879": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 6",
+   "addr:place": "DHA Phase 6",
+   "addr:province": "Sindh",
+   "addr:street": "Muslim Commercial Street 2",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "Pappu Chai Wala"
+  },
+  "lat": 24.7793462,
+  "lon": 67.0549035,
+  "slug": "pappu-chai-wala-2879",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Your local tea spot in Karachi",
+   "about": "Welcome to Pappu Chai Wala, a cozy caf\u00e9 located in Defence Housing Authority, Karachi. Drop by to enjoy our space in the neighborhood. We are always happy to serve you.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0686\u0627\u0626\u06d2 \u06a9\u06cc \u062c\u06af\u06c1",
+   "about_ur": "\u067e\u092a\u094d\u092a\u0942 \u0686\u0627\u0626\u06d2 \u0648\u0627\u0644\u0627 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u0645\u062d\u0644\u06d2 \u0645\u06cc\u06ba \u0627\u0633 \u062c\u06af\u06c1 \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4 \u06c1\u0645 \u06c1\u0645\u06cc\u0634\u06c1 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u06c1\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5132772734": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 8",
+   "addr:place": "DHA Phase 8",
+   "addr:province": "Sindh",
+   "addr:street": "Khayaban-e-Roomi",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "Cafe Enigma - DHA Phase 8"
+  },
+  "lat": 24.7899454,
+  "lon": 67.0746512,
+  "slug": "cafe-enigma-dha-phase-8-2734",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Enigma in Karachi.",
+   "about": "Welcome to Cafe Enigma, a local caf\u00e9 located in Defence Housing Authority, Karachi. We are excited to welcome you to our space in DHA Phase 8. Stop by to experience our caf\u00e9 in the neighborhood.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u09ab\u09c7 \u0627\u0646\u06cc\u06af\u0645\u0627 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u06cc\u09ab\u09c7 \u0627\u0646\u06cc\u06af\u0645\u0627 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u06a9\u06cc\u09ab\u09c7 \u06c1\u06d2\u06d4 \u06c1\u0645 DHA \u0641\u06cc\u0632 8 \u0645\u06cc\u06ba \u0627\u067e\u0646\u06d2 \u06c1\u0627\u06ba \u0622\u067e \u06a9\u0648 \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f \u06a9\u06c1\u0646\u06d2 \u06a9\u06d2 \u0645\u0646\u062a\u0638\u0631 \u06c1\u06cc\u06ba\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u06a9\u06cc\u09ab\u09c7 \u0645\u06cc\u06ba \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5133109205": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 6",
+   "addr:place": "DHA Phase 6",
+   "addr:province": "Sindh",
+   "addr:street": "Khayaban e Bukhari",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "Paratha Cafe"
+  },
+  "lat": 24.7868573,
+  "lon": 67.0577074,
+  "slug": "paratha-cafe-9205",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Paratha Cafe in Karachi",
+   "about": "Welcome to Paratha Cafe, a cozy caf\u00e9 located in Defence Housing Authority, Karachi. We are happy to serve you in our local neighborhood. Visit us today to experience our cafe.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u067e\u0631\u0627\u0679\u06be\u0627 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u067e\u0631\u0627\u0679\u06be\u0627 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u0648 \u06c1\u0645\u0627\u0631\u06d2 \u0645\u0642\u0627\u0645\u06cc \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f \u06a9\u06c1\u062a\u06d2 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u06a9\u06cc\u0641\u06d2 \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5137605637": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Agha Khan III Road (Garden Road)",
+   "amenity": "cafe",
+   "name": "Cafe Mubarak (Irani Cafe)",
+   "name:en": "Cafe Mubarak"
+  },
+  "lat": 24.8667388,
+  "lon": 67.024271,
+  "slug": "cafe-mubarak-5637",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Mubarak in Karachi",
+   "about": "Welcome to Cafe Mubarak, a charming caf\u00e9 located right here in Karachi. We are delighted to serve our local community in Karachi. Stop by and enjoy your time at our caf\u00e9 today.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u09ab\u09c7 \u0645\u0628\u0627\u0631\u06a9 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u06cc\u09ab\u09c7 \u0645\u0628\u0627\u0631\u06a9 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u06c1 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u062f\u0644\u06a9\u0634 \u06a9\u06cc\u09ab\u09c7 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u062a\u06d2 \u06c1\u0648\u0626\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u0648\u062a\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u06a9\u06cc\u09ab\u09c7 \u0645\u06cc\u06ba \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u0627\u067e\u0646\u06d2 \u0648\u0642\u062a \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5144889260": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Clarke Street",
+   "amenity": "cafe",
+   "name": "Al Fakhir Cafe"
+  },
+  "lat": 24.8581242,
+  "lon": 67.0237001,
+  "slug": "al-fakhir-cafe-9260",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Al Fakhir Cafe in Karachi.",
+   "about": "Welcome to Al Fakhir Cafe, a cozy caf\u00e9 located in Karachi. We are proud to serve our community here in Karachi.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u0644\u0641\u0627\u062e\u0631 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u0644\u0641\u0627\u062e\u0631 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node5146859648": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Bahadurabad",
+   "amenity": "cafe",
+   "name": "Cafe Al Harmain"
+  },
+  "lat": 24.8829832,
+  "lon": 67.0673084,
+  "slug": "cafe-al-harmain-9648",
+  "email": "",
+  "built": "2026-11-30",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Al Harmain in Karachi.",
+   "about": "Welcome to Cafe Al Harmain, a local caf\u00e9 located in Karachi. Visit us in Karachi to enjoy our space. We look forward to welcoming you.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u0641\u06d2 \u0627\u0644\u062d\u0631\u0645\u06cc\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06a9\u06cc\u0641\u06d2\u060c \u06a9\u06cc\u0641\u06d2 \u0627\u0644\u062d\u0631\u0645\u06cc\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u062c\u06af\u06c1 \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u0648 \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f \u06a9\u06c1\u0646\u06d2 \u06a9\u06d2 \u0645\u0646\u062a\u0638\u0631 \u06c1\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
  }
 }
