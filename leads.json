@@ -9859,5 +9859,245 @@
    "about_ur": "\u06a9\u0648\u06a9\u0648 9 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u06d2\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u06a9\u06cc\u0641\u06d2 \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06a9\u0644\u0641\u0679\u0646 \u0645\u06cc\u06ba \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
   },
   "tv": 4
+ },
+ "node5170686364": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 5",
+   "addr:place": "DHA Phase 5",
+   "addr:province": "Sindh",
+   "addr:street": "Badar Commercial Street 5",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "Waffuro"
+  },
+  "lat": 24.7972678,
+  "lon": 67.0456957,
+  "slug": "waffuro-6364",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Your neighborhood caf\u00e9 in Defence Housing Authority, Karachi.",
+   "about": "Welcome to Waffuro, a cozy caf\u00e9 located in Defence Housing Authority, Karachi. We are delighted to serve our local community and visitors alike. Stop by and enjoy your time at our caf\u00e9.",
+   "tagline_ur": "\u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u067e \u06a9\u0627 \u0627\u067e\u0646\u0627 \u06a9\u06cc\u0641\u06d2\u06d4",
+   "about_ur": "\u06a9\u0641\u0627\u0641\u0631\u0648 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u0627\u0648\u0631 \u0632\u0627\u0626\u0631\u06cc\u0646 \u062f\u0648\u0646\u0648\u06ba \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u0636\u0631\u0648\u0631 \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645\u0627\u0631\u06d2 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u0627\u067e\u0646\u06d2 \u0648\u0642\u062a \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5186221221": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 6",
+   "addr:place": "DHA Phase 6",
+   "addr:province": "Sindh",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "burger shop",
+   "name:en": "burger shop"
+  },
+  "lat": 24.7942601,
+  "lon": 67.0639624,
+  "slug": "burger-shop-1221",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Your local burger shop in Karachi",
+   "about": "Welcome to burger shop, a cozy caf\u00e9 located in Defence Housing Authority, Karachi. Drop by to enjoy our welcoming space and wonderful neighborhood atmosphere.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u067e \u06a9\u0627 \u0645\u0642\u0627\u0645\u06cc \u0628\u0631\u06af\u0631 \u0634\u0627\u067e",
+   "about_ur": "\u0628\u0631\u06af\u0631 \u0634\u0627\u067e \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u062e\u0648\u0634 \u0622\u0626\u0646\u062f \u0645\u0627\u062d\u0648\u0644 \u0627\u0648\u0631 \u0628\u06c1\u062a\u0631\u06cc\u0646 \u0645\u062d\u0644\u06d2 \u06a9\u06d2 \u062a\u062c\u0631\u0628\u06d2 \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5234947200": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 5",
+   "addr:place": "DHA Phase 5",
+   "addr:province": "Sindh",
+   "addr:street": "Stadium Lane 3",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "Iqbal Delhi Chaat House"
+  },
+  "lat": 24.8133926,
+  "lon": 67.0487041,
+  "slug": "iqbal-delhi-chaat-house-7200",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Iqbal Delhi Chaat House",
+   "about": "Welcome to Iqbal Delhi Chaat House, a charming caf\u00e9 located in Defence Housing Authority, Karachi. We are delighted to serve our community in the local area. Come visit us soon!",
+   "tagline_ur": "\u0627\u0642\u0628\u0627\u0644 \u062f\u06c1\u0644\u06cc \u0686\u0627\u0679 \u06c1\u0627\u0624\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u062a\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u062f\u0644\u06a9\u0634 \u06a9\u06cc\u0641\u06d2\u060c \u0627\u0642\u0628\u0627\u0644 \u062f\u06c1\u0644\u06cc \u0686\u0627\u0679 \u06c1\u0627\u0624\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u062c\u0644\u062f \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node5236289021": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:housenumber": "Phase 5",
+   "addr:place": "DHA Phase 5",
+   "addr:province": "Sindh",
+   "addr:street": "Stadium Lane 4",
+   "addr:suburb": "Defence Housing Authority",
+   "amenity": "cafe",
+   "name": "The Waffle Witch"
+  },
+  "lat": 24.8121788,
+  "lon": 67.0497822,
+  "slug": "the-waffle-witch-9021",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to The Waffle Witch Caf\u00e9.",
+   "about": "Welcome to The Waffle Witch, a cozy caf\u00e9 located in Defence Housing Authority, Karachi. We are happy to serve our local community. Visit us soon!",
+   "tagline_ur": "\u062f\u06cc \u0648\u0627\u0641\u0644 \u0648\u0686 \u06a9\u06cc\u0641\u06d2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0688\u06cc\u0641\u0646\u0633 \u06c1\u0627\u0624\u0633\u0646\u06af \u0627\u062a\u06be\u0627\u0631\u0679\u06cc\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u062e\u0648\u0634\u06af\u0648\u0627\u0631 \u06a9\u06cc\u0641\u06d2\u060c \u062f\u06cc \u0648\u0627\u0641\u0644 \u0648\u0686 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u06a9\u06cc \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u062c\u0644\u062f \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node5331855860": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:housenumber": "1",
+   "addr:street": "Nazimabad 3",
+   "amenity": "cafe",
+   "name": "Cafe Green"
+  },
+  "lat": 24.9156396,
+  "lon": 67.0278573,
+  "slug": "cafe-green-5860",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Green in Karachi",
+   "about": "Welcome to Cafe Green, a lovely caf\u00e9 located in Karachi. We are happy to serve our community here in Karachi. Come visit us soon!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u09ab\u09c7 \u06af\u0631\u06cc\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u06cc\u09ab\u09c7 \u06af\u0631\u06cc\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u06c1 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u067e\u06cc\u0627\u0631\u0627 \u06a9\u06cc\u0641\u0647 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u062a\u06d2 \u06c1\u0648\u0626\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u0648\u062a\u06cc \u06c1\u06d2\u06d4 \u062c\u0644\u062f \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node5334959083": {
+  "tags": {
+   "addr:city": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ar": "\u0643\u0631\u0627\u062a\u0634\u064a",
+   "addr:city:en": "Karachi",
+   "addr:city:ks": "\u06a9\u064e\u0631\u0672\u0686\u06cc",
+   "addr:city:pnb": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ps": "\u06a9\u0631\u0627\u0686\u06cd",
+   "addr:city:sd": "\u06aa\u0631\u0627\u0686\u064a",
+   "addr:city:ur": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:street": "Ayesha Manzi Chowrangi",
+   "amenity": "cafe",
+   "name": "Cafe Punch"
+  },
+  "lat": 24.9266147,
+  "lon": 67.0655345,
+  "slug": "cafe-punch-9083",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Punch in Karachi.",
+   "about": "Welcome to Cafe Punch, a lovely caf\u00e9 located in Karachi. Visit us in Karachi to enjoy our space. We are happy to serve you.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u09ab\u09c7 \u067e\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u06cc\u09ab\u09c7 \u067e\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u067e\u06cc\u0627\u0631\u0627 \u06a9\u06cc\u09ab\u09c7 \u06c1\u06d2\u06d4 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u0645\u0627\u0631\u06d2 \u06c1\u0627\u06ba \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4 \u06c1\u0645\u06cc\u06ba \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631 \u06a9\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u0648\u06af\u06cc\u06d4"
+  },
+  "tv": 4
+ },
+ "node5334959099": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Shahrah-e-Jahangir",
+   "amenity": "cafe",
+   "name": "Sabir Restaurant"
+  },
+  "lat": 24.9244662,
+  "lon": 67.0667665,
+  "slug": "sabir-restaurant-9099",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Sabir Restaurant in Karachi",
+   "about": "Welcome to Sabir Restaurant, a cozy caf\u00e9 located in Karachi. We are proud to serve our local community in Karachi. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0635\u0627\u0628\u0631 \u0631\u06cc\u0633\u0679\u0648\u0631\u0646\u0679 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0635\u0627\u0628\u0631 \u0631\u06cc\u0633\u0679\u0648\u0631\u0646\u0679 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0622\u0631\u0627\u0645 \u062f\u06c1 \u06a9\u06cc\u0641\u06d2 \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5340598779": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Shahrah Humayun",
+   "amenity": "cafe",
+   "name": "Cafe Darbar"
+  },
+  "lat": 24.925038,
+  "lon": 67.0507106,
+  "slug": "cafe-darbar-8779",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Cafe Darbar in Karachi.",
+   "about": "Welcome to Cafe Darbar, a lovely caf\u00e9 located right here in Karachi. We are proud to be a part of the Karachi community. Come visit us soon!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u06cc\u0641\u06d2 \u062f\u0631\u0628\u0627\u0631 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0628\u06c1\u062a\u0631\u06cc\u0646 \u06a9\u06cc\u0641\u06d2\u060c \u06a9\u06cc\u0641\u06d2 \u062f\u0631\u0628\u0627\u0631 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0627 \u062d\u0635\u06c1 \u06c1\u0648\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u062c\u0644\u062f \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node933110115": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "Ideal Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8671234,
+  "lon": 67.075395,
+  "slug": "ideal-bakers-0115",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Ideal Bakers in Karachi",
+   "about": "Welcome to Ideal Bakers, your local bakery located in PECHS, Karachi. We are happy to serve our community with our baked goods. Stop by our shop today.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u0626\u06cc\u0688\u06cc\u0644 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0622\u0626\u06cc\u0688\u06cc\u0644 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9 \u06a9\u06cc \u06af\u0626\u06cc \u0686\u06cc\u0632\u0648\u06ba \u06a9\u06d2 \u0633\u0627\u062a\u06be \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u062f\u06a9\u0627\u0646 \u067e\u0631 \u0622\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node1428259341": {
+  "tags": {
+   "name": "Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.876299,
+  "lon": 66.9428206,
+  "slug": "bakery-9341",
+  "email": "",
+  "built": "2026-12-03",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to our local bakery.",
+   "about": "Welcome to our bakery! We are a local business dedicated to serving you. Come visit our shop today.",
+   "tagline_ur": "\u06c1\u0645\u0627\u0631\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f! \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u06a9\u0627\u0631\u0648\u0628\u0627\u0631 \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u0648\u0642\u0641 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u062f\u06a9\u0627\u0646 \u067e\u0631 \u0622\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
  }
 }
