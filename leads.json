@@ -10529,5 +10529,228 @@
    "about_ur": "\u0631\u0627\u0626\u0644 \u0631\u0686 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u06c1 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u067e\u06cc\u0634 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u062f\u06a9\u0627\u0646 \u06a9\u0627 \u0648\u0632\u0679 \u06a9\u0631\u06cc\u06ba\u06d4"
   },
   "tv": 4
+ },
+ "node4762112432": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Clifton Block 8",
+   "addr:street": "Khayban e Iqbal",
+   "cuisine": "regional",
+   "name": "Shikarpur Sweets",
+   "shop": "bakery"
+  },
+  "lat": 24.8376592,
+  "lon": 67.0332568,
+  "slug": "shikarpur-sweets-2432",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Authentic regional bakery in Clifton Block 8",
+   "about": "Welcome to Shikarpur Sweets, a regional bakery located in Clifton Block 8, Karachi. We specialize in regional baked goods for our local community. Visit us to experience our unique regional offerings.",
+   "tagline_ur": "\u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 8 \u0645\u06cc\u06ba \u0645\u0633\u062a\u0646\u062f \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u0628\u06cc\u06a9\u0631\u06cc",
+   "about_ur": "\u0634\u06a9\u0627\u0631\u067e\u0648\u0631 \u0633\u0648\u06cc\u0679\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 8 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645 \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06d2 \u0644\u06cc\u06d2 \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u0628\u06cc\u06a9\u0688 \u0627\u0634\u06cc\u0627\u0621 \u0645\u06cc\u06ba \u0645\u06c1\u0627\u0631\u062a \u0631\u06a9\u06be\u062a\u06d2 \u06c1\u06cc\u06ba\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u0645\u0646\u0641\u0631\u062f \u0639\u0644\u0627\u0642\u0627\u0626\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762112435": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Clifton Block 8",
+   "addr:street": "Khayban e Iqbal",
+   "name": "Crispo Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8379041,
+  "lon": 67.0332254,
+  "slug": "crispo-bakery-2435",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Crispo Bakery in Karachi",
+   "about": "Crispo Bakery is a bakery located in Clifton Block 8, Karachi. We are happy to serve our local community.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u0631\u0633\u067e\u0633 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0633\u067e\u0633 \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 8 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762112461": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Clifton Block 8",
+   "addr:street": "Khayaban-e-Hafiz",
+   "name": "United King Clifton",
+   "shop": "bakery"
+  },
+  "lat": 24.8344357,
+  "lon": 67.0357148,
+  "slug": "united-king-clifton-2461",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to United King Clifton Karachi",
+   "about": "Welcome to United King Clifton in Clifton Block 8, Karachi. We are your local bakery proudly serving the community. Visit us today to experience our bakery products.",
+   "tagline_ur": "\u06cc\u0648\u0646\u0627\u0626\u06cc\u0679\u0688 \u06a9\u0646\u06af \u06a9\u0644\u0641\u0679\u0646 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 8 \u0645\u06cc\u06ba \u06cc\u0648\u0646\u0627\u0626\u06cc\u0679\u0688 \u06a9\u0646\u06af \u06a9\u0644\u0641\u0679\u0646 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0641\u062e\u0631 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631 \u0631\u06c1\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762522258": {
+  "tags": {
+   "addr:city": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ar": "\u0643\u0631\u0627\u062a\u0634\u064a",
+   "addr:city:en": "Karachi",
+   "addr:city:ks": "\u06a9\u064e\u0631\u0672\u0686\u06cc",
+   "addr:city:pnb": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ps": "\u06a9\u0631\u0627\u0686\u06cd",
+   "addr:city:sd": "\u06aa\u0631\u0627\u0686\u064a",
+   "addr:city:ur": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:street": "Ansari Saab Road",
+   "name": "Super Royal Bakery & Milk Shop",
+   "shop": "bakery"
+  },
+  "lat": 24.908004,
+  "lon": 67.0887567,
+  "slug": "super-royal-bakery-milk-shop-2258",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Super Royal Bakery & Milk Shop",
+   "about": "Welcome to Super Royal Bakery & Milk Shop, located in \u06a9\u0631\u0627\u0686\u06cc. We are a local bakery and milk shop serving the community. Visit us in \u06a9\u0631\u0627\u0686\u06cc today.",
+   "tagline_ur": "\u0633\u067e\u0631 \u0631\u0627\u0626\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u0627\u06cc\u0646\u0688 \u0645\u0644\u06a9 \u0634\u0627\u067e \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0633\u067e\u0631 \u0631\u0627\u0626\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u0627\u06cc\u0646\u0688 \u0645\u0644\u06a9 \u0634\u0627\u067e \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u0627\u0648\u0631 \u062f\u0648\u062f\u06be \u06a9\u06cc \u062f\u06a9\u0627\u0646 \u06c1\u06cc\u06ba \u062c\u0648 \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u062e\u062f\u0645\u0627\u062a \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u062a\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762522271": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Sajjad Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9084561,
+  "lon": 67.0827434,
+  "slug": "sajjad-bakery-2271",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Sajjad Bakery in Karachi.",
+   "about": "Welcome to Sajjad Bakery, a local bakery located in Karachi. We are proud to serve our community in Karachi. Visit us today to experience our bakery.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0633\u062c\u0627\u062f\u062a \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0633\u062c\u0627\u062f\u062a \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762593150": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Dolphin Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9062959,
+  "lon": 67.0815755,
+  "slug": "dolphin-bakers-3150",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4762593158": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Shalimar Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9054489,
+  "lon": 67.082199,
+  "slug": "shalimar-bakers-3158",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Shalimar Bakers in Karachi",
+   "about": "Welcome to Shalimar Bakers, your local bakery right here in Karachi. We are proud to serve the Karachi community with our baked goods. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0634\u0627\u0644\u06cc\u0645\u0627\u0631 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0634\u0627\u0644\u06cc\u0645\u0627\u0631 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06cc\u06c1\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9 \u06a9\u06cc \u06c1\u0648\u0626\u06cc \u0627\u0634\u06cc\u0627\u0621 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4762613093": {
+  "tags": {
+   "addr:city": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ar": "\u0643\u0631\u0627\u062a\u0634\u064a",
+   "addr:city:en": "Karachi",
+   "addr:city:ks": "\u06a9\u064e\u0631\u0672\u0686\u06cc",
+   "addr:city:pnb": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:city:ps": "\u06a9\u0631\u0627\u0686\u06cd",
+   "addr:city:sd": "\u06aa\u0631\u0627\u0686\u064a",
+   "addr:city:ur": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:housenumber": "Hussainabad",
+   "addr:street": "Shahrah Humayun",
+   "name": "United Sweets Bakers Nimco",
+   "shop": "bakery"
+  },
+  "lat": 24.9175566,
+  "lon": 67.0549761,
+  "slug": "united-sweets-bakers-nimco-3093",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to United Sweets Bakers Nimco",
+   "about": "Welcome to United Sweets Bakers Nimco, located in \u06a9\u0631\u0627\u0686\u06cc. We are a local bakery proudly serving the \u06a9\u0631\u0627\u0686\u06cc area. Visit us today!",
+   "tagline_ur": "\u06cc\u0648\u0646\u0627\u0626\u06cc\u0679\u0688 \u0633\u0648\u06cc\u0679\u0633 \u0628\u06cc\u06a9\u0631\u0632 \u0646\u0645\u06a9\u0648 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06cc\u0648\u0646\u0c48\u0c1f\u0cc6\u0a21 \u0633\u0648\u06cc\u0679\u0633 \u0628\u06cc\u06a9\u0631\u0632 \u0646\u0645\u06a9\u0648 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0641\u062e\u0631 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u062f\u0645\u0627\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u06d2 \u0631\u06c1\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4764159257": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Asr e Shereen Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9047893,
+  "lon": 67.0782699,
+  "slug": "asr-e-shereen-bakery-9257",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Asr e Shereen Bakery",
+   "about": "Welcome to Asr e Shereen Bakery in Karachi. We are a local bakery proudly serving the Karachi area. Visit us today to experience our bakery.",
+   "tagline_ur": "\u0639\u0635\u0631 \u0634\u06cc\u0631\u06cc\u06ba \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0639\u0635\u0631 \u0634\u06cc\u0631\u06cc\u06ba \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0641\u062e\u0631 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u062f\u0645\u0627\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u06d2 \u0631\u06c1\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4764256802": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Hollywood Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9055771,
+  "lon": 67.0785327,
+  "slug": "hollywood-bakery-6802",
+  "email": "",
+  "built": "2026-12-07",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Hollywood Bakery in Karachi",
+   "about": "Welcome to Hollywood Bakery! We are a local bakery located right here in Karachi. Stop by and visit us today.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u0627\u0644\u06cc \u0648\u0648\u0688 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06c1\u0627\u0644\u06cc \u0648\u0648\u0688 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f! \u06c1\u0645 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
  }
 }
