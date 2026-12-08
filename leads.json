@@ -10752,5 +10752,239 @@
    "about_ur": "\u06c1\u0627\u0644\u06cc \u0648\u0648\u0688 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f! \u06c1\u0645 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u06cc\u06ba\u06d4"
   },
   "tv": 4
+ },
+ "node4764256810": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "University Road",
+   "name": "Choco Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9033787,
+  "lon": 67.0756533,
+  "slug": "choco-bakers-6810",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4764692544": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Ziauddin Road",
+   "addr:suburb": "North Nazimabad Town",
+   "name": "SHABZ BAKERY",
+   "shop": "bakery"
+  },
+  "lat": 24.9321845,
+  "lon": 67.0606629,
+  "slug": "shabz-bakery-2544",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to SHABZ BAKERY in Karachi.",
+   "about": "Welcome to SHABZ BAKERY, a local bakery located in North Nazimabad Town, Karachi. We are happy to serve our community.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba SHABZ BAKERY \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0646\u0627\u0631\u062a\u06be \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f \u0679\u0627\u0624\u0646 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0628\u06cc\u06a9\u0631\u06cc SHABZ BAKERY \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u06a9\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4770056033": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "DHA Phase 6",
+   "addr:province": "Sindh",
+   "addr:street": "Khayaban-e-Seher",
+   "name": "Bravo Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8064885,
+  "lon": 67.0610969,
+  "slug": "bravo-bakers-6033",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Bravo Bakers in Karachi.",
+   "about": "Welcome to Bravo Bakers, located in DHA Phase 6, Karachi. We are your local bakery offering delicious baked goods. Visit us today to experience our fresh treats.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0688\u06cc \u0627\u06cc\u0686 \u0627\u06d2 \u0641\u06cc\u0632 6 \u0645\u06cc\u06ba \u0628\u0631\u0627\u0648\u0648 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0628\u0631\u0627\u0648\u0648 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0688\u06cc \u0627\u06cc\u0686 \u0627\u06d2 \u0641\u06cc\u0632 6\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u06d2\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0645\u0632\u06cc\u062f\u0627\u0631 \u0628\u06cc\u06a9\u0688 \u0627\u0634\u06cc\u0627\u0621 \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u062a\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u062a\u0627\u0632\u06c1 \u067e\u06a9\u0648\u0627\u0646\u0648\u06ba \u0633\u06d2 \u0644\u0637\u0641 \u0627\u0646\u062f\u0648\u0632 \u06c1\u0648\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4773326150": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Habi Road",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "Red Riding Hood Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8841193,
+  "lon": 67.0641531,
+  "slug": "red-riding-hood-bakery-6150",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4773326165": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Jamaluddin Afghani Road",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "La Farine Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8838613,
+  "lon": 67.0642496,
+  "slug": "la-farine-bakery-6165",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to La Farine Bakery in Karachi",
+   "about": "Welcome to La Farine Bakery, located in PECHS, Karachi. We are a local bakery ready to serve you. Visit us in your neighborhood today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0644\u0627 \u0641\u0627\u0631\u06cc\u0646\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0644\u0627 \u0641\u0627\u0631\u06cc\u0646\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4773326166": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Jamaluddin Afghani Road",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "La Farine Oven Fresh Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.883618,
+  "lon": 67.0643194,
+  "slug": "la-farine-oven-fresh-bakery-6166",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Oven fresh bakery in PECHS, Karachi.",
+   "about": "Welcome to La Farine Oven Fresh Bakery, located in PECHS, Karachi. We are a local bakery offering freshly baked goods daily. Visit us in your neighborhood today!",
+   "tagline_ur": "\u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062a\u0627\u0632\u06c1 \u0628\u06cc\u06a9\u0631\u06cc\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0644\u0627 \u0641\u0627\u0631\u06cc\u0646\u06c1 \u0627\u0648\u0648\u0646 \u0641\u0631\u06cc\u0634 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0631\u0648\u0632\u0627\u0646\u06c1 \u062a\u0627\u0632\u06c1 \u0628\u06cc\u06a9 \u06a9\u06cc \u06c1\u0648\u0626\u06cc \u0627\u0634\u06cc\u0627\u0621 \u067e\u06cc\u0634 \u06a9\u0631\u062a\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4773326172": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Alamgir Road",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "Choc-O-Licious",
+   "shop": "bakery"
+  },
+  "lat": 24.8837782,
+  "lon": 67.064778,
+  "slug": "choc-o-licious-6172",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Choc-O-Licious in Karachi!",
+   "about": "Welcome to Choc-O-Licious, a bakery located in PECHS, Karachi. We are happy to serve our local community.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0686\u0648\u06a9\u0648\u0644\u06cc\u0634\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f!",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0628\u06cc\u06a9\u0631\u06cc\u060c \u0686\u0648\u06a9\u0648\u0644\u06cc\u0634\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4774671160": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Siraj ud Dula Road",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "Vintage Bakeshop",
+   "shop": "bakery"
+  },
+  "lat": 24.8783245,
+  "lon": 67.0685707,
+  "slug": "vintage-bakeshop-1160",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4775013573": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Lalazar 10",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "Asco Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.877923,
+  "lon": 67.0638013,
+  "slug": "asco-bakery-3573",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Asco Bakery in Karachi",
+   "about": "Welcome to Asco Bakery, located in PECHS, Karachi. We are a local bakery ready to serve you. Visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u0633\u06a9\u0648\u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0622\u0633\u06a9\u0648\u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4777144226": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:postcode": "75460",
+   "addr:province": "Sindh",
+   "addr:street": "Bahadurabad Chowrangi",
+   "addr:suburb": "PECHS",
+   "is_in": "PECHS",
+   "name": "DACCA Sweets & Bakers Bahadurabad Branch.",
+   "shop": "bakery"
+  },
+  "lat": 24.8820122,
+  "lon": 67.0678503,
+  "slug": "dacca-sweets-bakers-bahadurabad-branch-4226",
+  "email": "",
+  "built": "2026-12-08",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to DACCA Sweets & Bakers.",
+   "about": "DACCA Sweets & Bakers Bahadurabad Branch is a bakery located in PECHS, Karachi. We are happy to serve our local community.",
+   "tagline_ur": "DACCA Sweets & Bakers \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "DACCA Sweets & Bakers \u0628\u06c1\u0627\u062f\u0631 \u0622\u0628\u0627\u062f \u0628\u0631\u0627\u0646\u0686 \u067e\u06cc \u0627\u06cc \u0633\u06cc \u0627\u06cc\u0686 \u0627\u06cc\u0633\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646_='\u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
  }
 }
