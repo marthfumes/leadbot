@@ -11467,5 +11467,197 @@
    "about_ur": "\u0633\u0648\u067e\u0631 \u0622\u0626\u06cc\u0688\u06cc\u0644 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0688\u06cc \u0627\u06cc\u0686 \u0627\u06d2 \u0641\u06cc\u0632 4 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u062f\u06cc\u06a9\u06be\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
   },
   "tv": 4
+ },
+ "node4790259259": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Clifton Block 5",
+   "addr:street": "Bank Road",
+   "name": "S Abdul Khaliq Sweets",
+   "shop": "bakery"
+  },
+  "lat": 24.827092,
+  "lon": 67.0324786,
+  "slug": "s-abdul-khaliq-sweets-9259",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Your neighborhood bakery in Clifton Block 5.",
+   "about": "Welcome to S Abdul Khaliq Sweets, a bakery located in Clifton Block 5, Karachi. We are proud to serve our local community.",
+   "tagline_ur": "\u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 5 \u0645\u06cc\u06ba \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc\u06d4",
+   "about_ur": "\u0627\u06cc\u0633 \u0639\u0628\u062f \u0627\u0644\u062e\u0627\u0644\u0642 \u0633\u0648\u06cc\u0679\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 5 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4791846662": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "21st Commercial Street",
+   "name": "Blue Ribbon Bakery Defence Phase 2",
+   "shop": "bakery"
+  },
+  "lat": 24.8322361,
+  "lon": 67.0700213,
+  "slug": "blue-ribbon-bakery-defence-phase-2-6662",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Blue Ribbon Bakery Defence Phase 2",
+   "about": "Welcome to Blue Ribbon Bakery Defence Phase 2 in Karachi. Visit our bakery located in Karachi for your daily needs. We are happy to serve the Karachi community.",
+   "tagline_ur": "\u0628\u0644\u06cc\u0648 \u0631\u0628\u0646 \u0628\u06cc\u06a9\u0631\u06cc \u0688\u06cc\u0641\u0646\u0633 \u0641\u06cc\u0632 2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0628\u0644\u06cc\u0648 \u0631\u0628\u0646 \u0628\u06cc\u06a9\u0631\u06cc \u0688\u06cc\u0641\u0646\u0633 \u0641\u06cc\u0632 2 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u0627\u067e\u0646\u06cc \u0631\u0648\u0632\u0645\u0631\u06c1 \u06a9\u06cc \u0636\u0631\u0648\u0631\u06cc\u0627\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u062f\u0648\u0631\u06c1 \u06a9\u0631\u06cc\u06ba\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0631\u06c1\u0627\u0626\u0634\u06cc\u0648\u06ba \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4791846667": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "South Park Avenue",
+   "name": "B Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8319616,
+  "lon": 67.0682128,
+  "slug": "b-bakers-6667",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to B Bakers in Karachi!",
+   "about": "Welcome to B Bakers, your local bakery right here in Karachi. We are happy to serve our community with delicious baked goods. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0628\u06cc \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f!",
+   "about_ur": "\u0628\u06cc \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06cc\u06c1\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0645\u0632\u06cc\u062f\u0627\u0631 \u0628\u06cc\u06a9\u0688 \u0627\u0634\u06cc\u0627\u0621 \u067e\u06cc\u0634 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4791846709": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "23rd Commercial Street",
+   "name": "Crispo Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8313113,
+  "lon": 67.0687453,
+  "slug": "crispo-bakers-6709",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4791846926": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Defenceview Main Road",
+   "name": "United Inn Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8336074,
+  "lon": 67.0806227,
+  "slug": "united-inn-bakery-6926",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to United Inn Bakery in Karachi",
+   "about": "Welcome to United Inn Bakery, your local bakery located right here in Karachi. We are proud to serve the community with our baked goods. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06cc\u0648\u0646\u0627\u0626\u06cc\u0679\u0688 \u0627\u0646 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06cc\u0cc1\u0ca8\u0a3e\u0a08\u0a1f\u0a21 \u0625\u0646 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0622\u067e \u06a9\u06cc \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0688 \u0627\u0634\u06cc\u0627\u0621 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4791991033": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "M.A. Jinnah Road",
+   "name": "VIP Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8491816,
+  "lon": 66.9972279,
+  "slug": "vip-bakers-1033",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4791991064": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "M.A. Jinnah Road",
+   "name": "Subhanallah Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8554859,
+  "lon": 67.0088342,
+  "slug": "subhanallah-bakery-1064",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Subhanallah Bakery in Karachi.",
+   "about": "Welcome to Subhanallah Bakery located in Karachi. We are a local bakery serving the Karachi area. Visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0633\u0628\u062d\u0627\u0646 \u0627\u0644\u0644\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0633\u0628\u062d\u0627\u0646 \u0627\u0644\u0644\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u062f\u0645\u0627\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u06cc\u0646\u06d2 \u0648\u0627\u0644\u06cc \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4791991065": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "M.A. Jinnah Road",
+   "name": "Bombay Nimco Light House",
+   "shop": "bakery"
+  },
+  "lat": 24.8554999,
+  "lon": 67.0089205,
+  "slug": "bombay-nimco-light-house-1065",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "tv": 4
+ },
+ "node4792035070": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "M.A. Jinnah Road",
+   "name": "7 Day Sweets & Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.8657029,
+  "lon": 67.026232,
+  "slug": "7-day-sweets-bakers-5070",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Fresh treats in Karachi daily.",
+   "about": "Welcome to 7 Day Sweets & Bakers in Karachi. We are a local bakery ready to serve you. Visit us in Karachi for your bakery needs.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0631\u0648\u0632\u0627\u0646\u06c1 \u062a\u0627\u0632\u06c1 \u0645\u06cc\u0679\u06be\u06cc \u0686\u06cc\u0632\u06cc\u06ba\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba 7 \u0688\u06d2 \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0636\u0631\u0648\u0631\u06cc\u0627\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4793053925": {
+  "tags": {
+   "addr.source:city": "survey",
+   "addr:city": "\u06a9\u0631\u0627\u0686\u06cc",
+   "addr:country": "PK",
+   "addr:place": "Clifton Block 2",
+   "addr:province": "Sindh",
+   "addr:street": "Clifton Block 2",
+   "name": "Ali Shakeel Milk Centre",
+   "name:en": "Ali Shakeel Milk Centre",
+   "shop": "bakery"
+  },
+  "lat": 24.8118887,
+  "lon": 67.0175733,
+  "slug": "ali-shakeel-milk-centre-3925",
+  "email": "",
+  "built": "2026-12-13",
+  "status": "no_email",
+  "tv": 4
  }
 }
