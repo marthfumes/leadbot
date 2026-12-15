@@ -11659,5 +11659,211 @@
   "built": "2026-12-13",
   "status": "no_email",
   "tv": 4
+ },
+ "node4801407772": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:place": "Clifton Block 7",
+   "addr:street": "Clifton Block 7",
+   "country": "PK",
+   "name": "Sohny Sweets & Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.829675,
+  "lon": 67.0334379,
+  "slug": "sohny-sweets-bakers-7772",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Sohny Sweets & Bakers",
+   "about": "Welcome to Sohny Sweets & Bakers in Clifton Block 7, Karachi. We are your local bakery offering delicious treats for everyone. Visit us today to experience our wonderful bakery items.",
+   "tagline_ur": "\u0635\u06c1\u0628\u06cc \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u06a9\u0644\u0641\u0679\u0646 \u0628\u0644\u0627\u06a9 7 \u0645\u06cc\u06ba \u0635\u06c1\u0628\u06cc \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0633\u0628 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0644\u0630\u06cc\u0630 \u0627\u0634\u06cc\u0627\u0621 \u067e\u06cc\u0634 \u06a9\u0631\u062a\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u0634\u0627\u0646\u062f\u0627\u0631 \u0628\u06cc\u06a9\u0631\u06cc \u0622\u0626\u0679\u0645\u0632 \u06a9\u0627 \u062a\u062c\u0631\u0628\u06c1 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u0622\u062c \u06c1\u06cc \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4803710056": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Gizri Road",
+   "name": "Kamal Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8204457,
+  "lon": 67.0470007,
+  "slug": "kamal-bakery-0056",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Kamal Bakery in Karachi",
+   "about": "Welcome to Kamal Bakery, your local bakery right here in Karachi. We are proud to serve our community in Karachi with quality baked goods. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u0645\u0627\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0645\u0627\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06cc\u06c1\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0622\u067e \u06a9\u06cc \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0645\u0639\u06cc\u0627\u0631\u06cc \u0628\u06cc\u06a9 \u0627\u0634\u06cc\u0627\u0621 \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645\u06cc\u06ba \u0648\u0632\u0679 \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4804188790": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "9th Commercial Lane",
+   "name": "The Bakery- Zamzama",
+   "shop": "bakery"
+  },
+  "lat": 24.8189737,
+  "lon": 67.0400899,
+  "slug": "the-bakery-zamzama-8790",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to The Bakery- Zamzama in Karachi",
+   "about": "Welcome to The Bakery- Zamzama, a local bakery located in Karachi. We are proud to serve our community in Karachi. Visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062f\u06cc \u0628\u06cc\u06a9\u0631\u06cc- \u0632\u0645\u0632\u0645\u06c1 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u062f\u06cc \u0628\u06cc\u06a9\u0631\u06cc- \u0632\u0645\u0632\u0645\u06c1 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4805954523": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "3rd Commercial Lane",
+   "name": "Pie In The Sky Bakery- Zamzama",
+   "shop": "bakery"
+  },
+  "lat": 24.8173622,
+  "lon": 67.0423176,
+  "slug": "pie-in-the-sky-bakery-zamzama-4523",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Pie In The Sky Bakery",
+   "about": "Welcome to Pie In The Sky Bakery, located in Karachi. We are proud to serve the local community in Karachi. Visit us to experience our bakery today.",
+   "tagline_ur": "\u067e\u0627\u0626 \u0627\u0646 \u062f\u06cc \u0627\u0633\u06a9\u0627\u0626\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u067e\u0627\u0626 \u0627\u0646 \u062f\u06cc \u0627\u0633\u06a9\u0627\u0626\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u062f\u0648\u0631\u06c1 \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4805954563": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "2nd Commercial Lane",
+   "name": "Sam's Cake Factory",
+   "shop": "bakery"
+  },
+  "lat": 24.8158015,
+  "lon": 67.0423462,
+  "slug": "sam-s-cake-factory-4563",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Sam's Cake Factory in Karachi.",
+   "about": "Welcome to Sam's Cake Factory, a local bakery located in Karachi. We are proud to serve the Karachi community with our bakery offerings. Visit us in Karachi today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0633\u0645\u0632 \u06a9\u06cc\u06a9 \u0641\u06cc\u06a9\u0679\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0633\u0645\u0632 \u06a9\u06cc\u06a9 \u0641\u06cc\u06a9\u0679\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u067e\u06cc\u0634 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4805954580": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "5th Commercial Lane",
+   "name": "Sugaries- Zamzama",
+   "shop": "bakery"
+  },
+  "lat": 24.8161163,
+  "lon": 67.0409924,
+  "slug": "sugaries-zamzama-4580",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Sugaries in Zamzama, Karachi.",
+   "about": "Welcome to Sugaries- Zamzama, a local bakery located in Karachi. We are happy to serve the Karachi community with our bakery items.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0632\u0645\u0632\u0645\u06c1 \u0645\u06cc\u06ba \u0633\u0648\u06af\u0631\u06cc\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0633\u0648\u06af\u0631\u06cc\u0632\u06d4 \u0632\u0645\u0632\u0645\u06c1 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u067e\u06cc\u0634 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u062e\u0648\u0634\u06cc \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
+ },
+ "node4809964514": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Allama Shabbir Ahmed Usmani Road",
+   "name": "Royal Dhaka Sweets & Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9286352,
+  "lon": 67.097359,
+  "slug": "royal-dhaka-sweets-bakers-4514",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Royal Dhaka Sweets & Bakers",
+   "about": "Welcome to Royal Dhaka Sweets & Bakers in Karachi. We are a local bakery proudly serving the Karachi area. Visit us today for your bakery needs.",
+   "tagline_ur": "\u0631\u0627\u0626\u0644 \u0688\u06be\u0627\u06a9\u06c1 \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0631\u0627\u0626\u0644 \u0688\u06be\u0627\u06a9\u06c1 \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0641\u062e\u0631 \u06a9\u06d2 \u0633\u0627\u062a\u06be \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u062f\u0645\u0627\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u06d2 \u0631\u06c1\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u062f\u0648\u0631\u06c1 \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node4809964518": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Allama Shabbir Ahmed Usmani Road",
+   "name": "Karamel",
+   "shop": "bakery"
+  },
+  "lat": 24.9290546,
+  "lon": 67.0972629,
+  "slug": "karamel-4518",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Karamel bakery in Karachi.",
+   "about": "Welcome to Karamel, a bakery located right here in Karachi. We are happy to serve our local community. Visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06a9\u0631\u0645\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0631\u0645\u0644 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u0645\u0642\u0627\u0645\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u062a\u06d2 \u06c1\u0648\u0626\u06d2 \u062e\u0648\u0634\u06cc \u06c1\u0648\u062a\u06cc \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4810006284": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Rashid Minhas Road",
+   "name": "Royal Dhaka",
+   "shop": "bakery"
+  },
+  "lat": 24.9203675,
+  "lon": 67.0952988,
+  "slug": "royal-dhaka-6284",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Royal Dhaka Bakery in Karachi",
+   "about": "Welcome to Royal Dhaka, your local bakery located right here in Karachi. We are proud to serve the community in Karachi with our bakery offerings. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0631\u0627\u0626\u0644 \u0688\u06be\u0627\u06a9\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0631\u0627\u0626\u0644 \u0688\u06be\u0627\u06a9\u06c1 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u06cc \u0648\u0627\u0642\u0639 \u0622\u067e \u06a9\u06cc \u0627\u067e\u0646\u06cc \u0644\u0648\u06a9\u0644 \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0627\u067e\u0646\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u06cc \u0645\u0635\u0646\u0648\u0639\u0627\u062a \u067e\u06cc\u0634 \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u0622\u0626\u06cc\u06ba \u0627\u0648\u0631 \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4810084723": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Rashid Minhas Road",
+   "name": "Umay Shreen Sweet &bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9223502,
+  "lon": 67.0936488,
+  "slug": "umay-shreen-sweet-bakers-4723",
+  "email": "",
+  "built": "2026-12-15",
+  "status": "no_email",
+  "tv": 4
  }
 }
