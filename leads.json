@@ -11865,5 +11865,233 @@
   "built": "2026-12-15",
   "status": "no_email",
   "tv": 4
+ },
+ "node4810084725": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Rashid Minhas Road",
+   "name": "Dacca Sweets and Bakers",
+   "shop": "bakery"
+  },
+  "lat": 24.9228541,
+  "lon": 67.0932224,
+  "slug": "dacca-sweets-and-bakers-4725",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Dacca Sweets and Bakers",
+   "about": "Welcome to Dacca Sweets and Bakers, a bakery located in Karachi. We are proud to serve the Karachi area. Visit us today!",
+   "tagline_ur": "\u0688\u09cd\u09af\u09be\u0995\u09be \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0688\u09cd\u09af\u09be\u0995\u09be \u0633\u0648\u06cc\u0679\u0633 \u0627\u06cc\u0646\u0688 \u0628\u06cc\u06a9\u0631\u0632 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u062e\u062f\u0645\u0627\u062a \u0627\u0646\u062c\u0627\u0645 \u062f\u06cc\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4810084726": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Rashid Minhas Road",
+   "name": "Master Cakes",
+   "shop": "bakery"
+  },
+  "lat": 24.9227261,
+  "lon": 67.0933485,
+  "slug": "master-cakes-4726",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Master Cakes in Karachi",
+   "about": "Welcome to Master Cakes, a local bakery located right here in Karachi. We are always happy to serve our community with delicious baked goods. Stop by and visit our bakery today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0645\u0627\u0633\u0679\u0631 \u06a9\u06cc\u06a9\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0645\u0627\u0633\u0679\u0631 \u06a9\u06cc\u06a9\u0633 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645 \u06c1\u0645\u06cc\u0634\u06c1 \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u0648 \u0645\u0632\u06cc\u062f\u0627\u0631 \u0628\u06cc\u06a9\u0688 \u0627\u0634\u06cc\u0627\u0621 \u0641\u0631\u0627\u06c1\u0645 \u06a9\u0631\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u067e\u0631\u062c\u0648\u0634 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0627 \u0648\u0632\u0679 \u06a9\u0631\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4810084736": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Sahba Akhter Road",
+   "name": "United Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9137099,
+  "lon": 67.0813641,
+  "slug": "united-bakery-4736",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to United Bakery in Karachi",
+   "about": "Welcome to United Bakery, a local bakery located in Karachi. We are proud to serve our community in Karachi. Stop by and visit us today!",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06cc\u0648\u0646\u0679\u0688 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06cc\u0646\u0627\u0626\u0679\u0688 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u06c1 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4810084738": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:street": "Sahba Akhter Road",
+   "name": "Famous Delhi Sweet Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9134808,
+  "lon": 67.0810568,
+  "slug": "famous-delhi-sweet-bakery-4738",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Famous Delhi Sweet Bakery.",
+   "about": "Welcome to Famous Delhi Sweet Bakery, a local bakery located in Karachi. We are proud to serve the Karachi community. Visit us today!",
+   "tagline_ur": "\u0641\u06cc\u0645\u0633 \u062f\u06c1\u0644\u06cc \u0633\u0648\u06cc\u0679 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0641\u06cc\u0645\u0633 \u062f\u06c1\u0644\u06cc \u0633\u0648\u06cc\u0679 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631\u0646\u06d2 \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node4811931222": {
+  "tags": {
+   "name": "Maqqah Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.8324255,
+  "lon": 67.0440882,
+  "slug": "maqqah-bakery-1222",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Maqqah Bakery",
+   "about": "Welcome to Maqqah Bakery. We are a local bakery ready to serve you. Visit us today.",
+   "tagline_ur": "\u0645\u06a9\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0645\u06a9\u06c1 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06d2\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5078977925": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "Nazimabad 1",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Nazimabad 1",
+   "name": "Aslam Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.904669,
+  "lon": 67.0276261,
+  "slug": "aslam-bakery-7925",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Aslam Bakery in Karachi",
+   "about": "Welcome to Aslam Bakery, located in Nazimabad 1, Karachi. We are your local bakery ready to serve you. Visit us in Karachi today.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0627\u0633\u0644\u0645 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u0627\u0633\u0644\u0645 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 1\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u06d2\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u0622\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5078977930": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "Nazimabad 1",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Nazimabad 1",
+   "name": "Prince Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9080848,
+  "lon": 67.0268704,
+  "slug": "prince-bakery-7930",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Prince Bakery in Karachi.",
+   "about": "Welcome to Prince Bakery, located in Nazimabad 1, Karachi. We are a local bakery ready to serve you. Visit us in your neighborhood.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 1 \u0645\u06cc\u06ba \u067e\u0631\u0646\u0633 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u067e\u0631\u0646\u0633 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u060c \u062c\u0648 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 1\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u06c1\u06d2\u06d4 \u06c1\u0645 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u06c1\u0645\u0627\u0631\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u06c1\u0645 \u0633\u06d2 \u0645\u0644\u0627\u0642\u0627\u062a \u06a9\u0631\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5078977954": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "Nazimabad 1",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Sir Shah Muhammad Suleman Road",
+   "name": "Millat Bakery and Sweet",
+   "shop": "bakery"
+  },
+  "lat": 24.902802,
+  "lon": 67.0237939,
+  "slug": "millat-bakery-and-sweet-7954",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Millat Bakery and Sweet",
+   "about": "Welcome to Millat Bakery and Sweet located in Nazimabad 1, Karachi. We are your local bakery ready to serve you. Visit us today!",
+   "tagline_ur": "\u0645\u0644\u062a \u0628\u06cc\u06a9\u0631\u06cc \u0627\u06cc\u0646\u0688 \u0633\u0648\u06cc\u0679 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f",
+   "about_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 1 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0645\u0644\u062a \u0628\u06cc\u06a9\u0631\u06cc \u0627\u06cc\u0646\u0688 \u0633\u0648\u06cc\u0679 \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u0622\u067e \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u06cc\u0627\u0631 \u06c1\u06cc\u06ba\u06d4 \u0622\u062c \u06c1\u06cc \u06c1\u0645\u0627\u0631\u06d2 \u067e\u0627\u0633 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba!"
+  },
+  "tv": 4
+ },
+ "node5079172414": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "Nazimabad 2",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Nazimabad 1",
+   "name": "Master Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9077709,
+  "lon": 67.0346421,
+  "slug": "master-bakery-2414",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Master Bakery in Karachi.",
+   "about": "Welcome to Master Bakery, located in Nazimabad 2, Karachi. We are your local bakery serving the community. Visit us to see what we have to offer.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 2 \u0645\u06cc\u06ba \u0645\u0627\u0633\u0679\u0631 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0645\u0627\u0633\u0679\u0631 \u0628\u06cc\u06a9\u0631\u06cc\u060c \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 2\u060c \u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4 \u06c1\u0645 \u0622\u067e \u06a9\u06cc \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06cc\u06ba \u062c\u0648 \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u06a9\u0631 \u0631\u06c1\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u0627\u0631\u06cc \u067e\u06cc\u0634\u06a9\u0634\u06cc\u06ba \u062f\u06cc\u06a9\u06be\u0646\u06d2 \u06a9\u06d2 \u0644\u06cc\u06d2 \u062a\u0634\u0631\u06cc\u0641 \u0644\u0627\u0626\u06cc\u06ba\u06d4"
+  },
+  "tv": 4
+ },
+ "node5079404683": {
+  "tags": {
+   "addr:city": "Karachi",
+   "addr:country": "PK",
+   "addr:place": "Nazimabad 2",
+   "addr:postcode": "74700",
+   "addr:province": "Sindh",
+   "addr:street": "Nazimabad 1",
+   "name": "Super Asia Bakery",
+   "shop": "bakery"
+  },
+  "lat": 24.9066324,
+  "lon": 67.0344651,
+  "slug": "super-asia-bakery-4683",
+  "email": "",
+  "built": "2026-12-19",
+  "status": "no_email",
+  "ai": {
+   "tagline": "Welcome to Super Asia Bakery in Karachi.",
+   "about": "Super Asia Bakery is a local bakery located in Nazimabad 2, Karachi. We are proud to serve our community in the area.",
+   "tagline_ur": "\u06a9\u0631\u0627\u0686\u06cc \u0645\u06cc\u06ba \u0633\u067e\u0631 \u0627\u06cc\u0634\u06cc\u0627 \u0628\u06cc\u06a9\u0631\u06cc \u0645\u06cc\u06ba \u062e\u0648\u0634 \u0622\u0645\u062f\u06cc\u062f\u06d4",
+   "about_ur": "\u0633\u067e\u0631 \u0627\u06cc\u0634\u06cc\u0627 \u0628\u06cc\u06a9\u0631\u06cc \u06a9\u0631\u0627\u0686\u06cc \u06a9\u06d2 \u0639\u0644\u0627\u0642\u06d2 \u0646\u0627\u0638\u0645 \u0622\u0628\u0627\u062f 2 \u0645\u06cc\u06ba \u0648\u0627\u0642\u0639 \u0627\u06cc\u06a9 \u0645\u0642\u0627\u0645\u06cc \u0628\u06cc\u06a9\u0631\u06cc \u06c1\u06d2\u06d4 \u06c1\u0645\u06cc\u06ba \u0627\u0633 \u0639\u0644\u0627\u0642\u06d2 \u0645\u06cc\u06ba \u0627\u067e\u0646\u06cc \u06a9\u0645\u06cc\u0648\u0646\u0679\u06cc \u06a9\u06cc \u062e\u062f\u0645\u062a \u067e\u0631 \u0641\u062e\u0631 \u06c1\u06d2\u06d4"
+  },
+  "tv": 4
  }
 }
